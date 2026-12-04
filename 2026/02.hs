@@ -1,4 +1,4 @@
--- ghc -O2 -o day2 day2.hs
+-- ghc -O2 -o 02 02.hs
 import Data.List (elemIndex, unfoldr)
 import Data.Maybe (fromJust, listToMaybe)
 d a b = (b - a - 1) `mod` 6 + 1

@@ -1,4 +1,4 @@
--- ghc -O2 -o day1 day1.hs
+-- ghc -O2 -o 01 01.hs
 import Data.List
 main = do
   f <- map head . sortOn length . group . sort . map read . lines <$> readFile "input/input_1.txt"

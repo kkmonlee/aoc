@@ -1,4 +1,4 @@
-# julia day3.jl
+# julia 03.jl
 grid  = readlines("input/input_3.txt")
 trees = Set(complex(x, y) for (y, row) in enumerate(grid) for (x, ch) in enumerate(row) if ch == '#')
 pts   = collect(trees)
