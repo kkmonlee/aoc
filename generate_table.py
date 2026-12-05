@@ -36,6 +36,7 @@ PROBLEMS = {
     ("2026", 2): ("Trivial", "modular arithmetic, greedy simulation"),
     ("2026", 3): ("Trivial", "computational geometry, vector rotation, hash set lookup"),
     ("2026", 4): ("Trivial", "string periodicity, wildcard matching"),
+    ("2026", 5): ("Trivial", "state-space search, BFS, fixed-point iteration"),
     # 2025
     ("2025", 1): ("Trivial", "modular arithmetic"),
     ("2025", 2): ("Trivial", "number theory, repunits"),

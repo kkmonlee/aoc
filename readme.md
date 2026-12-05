@@ -12,6 +12,7 @@ language choice is based on the problem and vibes
         </tr>
     </thead>
     <tbody>
+      <tr><td>05</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/05.hs'>Haskell</a></td><td>Trivial</td><td>state-space search, BFS, fixed-point iteration</td></tr>
       <tr><td>04</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/04.hs'>Haskell</a></td><td>Trivial</td><td>string periodicity, wildcard matching</td></tr>
       <tr><td>03</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/03.jl'>Julia</a></td><td>Trivial</td><td>computational geometry, vector rotation, hash set lookup</td></tr>
       <tr><td>02</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/02.hs'>Haskell</a></td><td>Trivial</td><td>modular arithmetic, greedy simulation</td></tr>
