@@ -12,6 +12,7 @@ language choice is based on the problem and vibes
         </tr>
     </thead>
     <tbody>
+      <tr><td>08</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/08.hs'>Haskell</a></td><td>Easy</td><td>triangular numbers, integer square root</td></tr>
       <tr><td>07</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/07.wl'>Mathematica</a></td><td>Easy</td><td>linear systems, exact Gaussian elimination, complex numbers</td></tr>
       <tr><td>06</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/06.wl'>Mathematica</a></td><td>Easy</td><td>BFS, graph embedding, grid reconstruction, orientation search</td></tr>
       <tr><td>05</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/05.hs'>Haskell</a></td><td>Trivial</td><td>state-space search, BFS, fixed-point iteration</td></tr>
