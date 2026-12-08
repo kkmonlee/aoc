@@ -2,6 +2,8 @@
 seed :: String
 seed = "wsgmctdp"
 
+-- step n copies 2n - 2 - j
+-- step n writes [10 + (n - 1) n / 2, 10 + n(n + 1) / 2)
 letter :: Int -> Char
 letter p
   | p < l0    = seed !! p
