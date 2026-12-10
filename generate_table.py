@@ -41,6 +41,7 @@ PROBLEMS = {
     ("2026", 7): ("Easy", "linear systems, exact Gaussian elimination, complex numbers"),
     ("2026", 8): ("Easy", "triangular numbers, integer square root"),
     ("2026", 9): ("Medium", "constraint propagation, Hamiltonian cycle"),
+    ("2026", 10): ("Medium", "BFS, bitmask DP, A* search, pattern-database heuristic"),
     # 2025
     ("2025", 1): ("Trivial", "modular arithmetic"),
     ("2025", 2): ("Trivial", "number theory, repunits"),
