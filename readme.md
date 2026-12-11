@@ -12,6 +12,7 @@ language choice is based on the problem and vibes
         </tr>
     </thead>
     <tbody>
+      <tr><td>11</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/11.hs'>Haskell</a></td><td>Easy</td><td>interval arithmetic, piecewise linear maps</td></tr>
       <tr><td>10</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/10.jl'>Julia</a></td><td>Medium</td><td>BFS, bitmask DP, A* search, pattern-database heuristic</td></tr>
       <tr><td>09</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/09.jl'>Julia</a></td><td>Medium</td><td>constraint propagation, Hamiltonian cycle</td></tr>
       <tr><td>08</td><td><a href='https://github.com/kkmonlee/aoc/blob/main/2026/08.hs'>Haskell</a></td><td>Easy</td><td>triangular numbers, integer square root</td></tr>
