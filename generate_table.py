@@ -43,6 +43,7 @@ PROBLEMS = {
     ("2026", 9): ("Medium", "constraint propagation, Hamiltonian cycle"),
     ("2026", 10): ("Medium", "BFS, bitmask DP, A* search, pattern-database heuristic"),
     ("2026", 11): ("Easy", "interval arithmetic, piecewise linear maps"),
+    ("2026", 12): ("Medium", "shortest paths in recursive maze, Dijkstra"),
     # 2025
     ("2025", 1): ("Trivial", "modular arithmetic"),
     ("2025", 2): ("Trivial", "number theory, repunits"),
